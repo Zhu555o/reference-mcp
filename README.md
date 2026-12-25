@@ -4,6 +4,13 @@
 >
 > **Local offline QuickRef cheatsheet MCP server** — Context7-style two-step retrieval, H2/H3 outline navigation, OS-scoped shortcut lookup, and automatic live incremental indexing for developer cheatsheets (`jaywcjlove/reference` and compatible Markdown repos).
 
+> [!WARNING]
+> **AI 创作声明 / AI-Assisted Authorship Notice**
+>
+> 本项目的架构设计、核心代码、自动化测试与文档主要由 **AI 辅助创作（Antigravity）** 并在人工需求引导与评审下完成。尽管已通过全量自动化测试与 216 篇真实语料相关性评测，仍建议在生产环境使用或对外暴露服务前进行必要的代码审查与安全复核；如发现边界缺陷，欢迎提交 Issue 或 PR 改进。
+>
+> This project's architecture, source code, tests, and documentation were primarily generated and co-authored with **AI assistance (Antigravity)** under human direction and review. While verified by automated unit, integration, and corpus relevance test suites, please review the code before production use or exposing it beyond localhost.
+
 ---
 
 ## 核心特性 / Features
@@ -162,3 +169,20 @@ npm run reindex             # 强制重建本地 SQLite 缓存
 # 使用 MCP Inspector 交互式调试 Tools / Resources / Prompts
 npx @modelcontextprotocol/inspector node dist/index.js
 ```
+
+---
+
+## 贡献者 / Contributors
+
+| 贡献者 / Contributor | 角色 / Role | 说明 / Contributions |
+| --- | --- | --- |
+| **Zhu555o** | Project Owner & Maintainer | 项目发起、需求与架构决策、验收与维护 |
+| **Antigravity** *(Google DeepMind)* | AI Co-Author & Engineering Assistant | 语料审计、系统架构、TypeScript/SQLite 实现、测试评测与文档编写 |
+
+> **上游致谢 / Upstream Credit**：默认速查表数据源自开源项目 [jaywcjlove/reference](https://github.com/jaywcjlove/reference)，本仓库仅作为只读索引与 MCP 协议适配层。
+
+---
+
+## 许可证 / License
+
+[MIT License](./LICENSE) © 2026 Zhu555o
